@@ -1985,3 +1985,24 @@ function vowelCount(str) {
     return count;
 }
 console.log(vowelCount("Hello"));
+
+
+
+
+
+
+
+
+/*
+============================================================================
+68. Write a function that returns the factorial of n using a loop. 
+============================================================================
+*/
+function factorial(facVal){
+    let total = 1;
+    for(let i = 1; i <= facVal;i++){
+        total = total * i;
+    }
+    return total;
+}
+console.log(factorial(5));
