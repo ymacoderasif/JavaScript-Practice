@@ -2031,3 +2031,36 @@ function factorial(n) {
 }
 
 console.log(factorial(5));
+
+
+
+
+
+
+
+
+/*
+=======================================================================================================
+70. Write a function run(callback) that calls the callback with the value 10. Pass different 
+callbacks to it. 
+=======================================================================================================
+*/
+function run(callback) {
+    callback(10);
+}
+
+function square(num) {
+    console.log(num * num);
+}
+
+function double(num) {
+    console.log(num * 2);
+}
+
+function print(num) {
+    console.log(num);
+}
+
+run(square);
+run(double);
+run(print);
