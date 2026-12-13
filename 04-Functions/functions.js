@@ -2064,3 +2064,23 @@ function print(num) {
 run(square);
 run(double);
 run(print);
+
+
+
+
+
+
+
+
+/*
+============================================================================================
+11. Write multiplier(n) that returns a function which multiplies its input by n. 
+============================================================================================
+*/
+function multiplier(n){
+    return function multiplies(input){
+        return n * input;
+    }
+}
+let result = multiplier(2);
+console.log(result(5));
