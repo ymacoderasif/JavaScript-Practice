@@ -2138,3 +2138,30 @@ function sum(){
     return total;
 }
 console.log(sum(1,2,3,4));
+
+
+
+
+
+
+
+
+/*
+============================================================
+75. Write one pure function and one impure function.
+============================================================
+*/
+let a = 12;
+
+// pure Function 
+function pure(){
+    console.log("Hello World");
+}
+pure();
+
+//impure Functions
+function impure(){
+    a++;
+    console.log(a);
+}
+impure();
