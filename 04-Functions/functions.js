@@ -2074,7 +2074,7 @@ run(print);
 
 /*
 ============================================================================================
-11. Write multiplier(n) that returns a function which multiplies its input by n. 
+71. Write multiplier(n) that returns a function which multiplies its input by n. 
 ============================================================================================
 */
 function multiplier(n){
@@ -2084,3 +2084,18 @@ function multiplier(n){
 }
 let result = multiplier(2);
 console.log(result(5));
+
+
+
+
+
+
+
+/*
+=======================================================================================
+72. Write an IIFE (Immediately Invoked Function Expression) that logs "Hello". 
+=======================================================================================
+*/
+(function(){
+    console.log("Hello");
+})();
