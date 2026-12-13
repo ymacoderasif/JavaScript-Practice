@@ -2099,3 +2099,21 @@ console.log(result(5));
 (function(){
     console.log("Hello");
 })();
+
+
+
+
+
+
+
+
+/*
+=======================================================================================================
+73. What is the difference between parameters and arguments? Write a function and call it with 
+extra arguments to show it. 
+=======================================================================================================
+*/
+function acceptParameter(a,b){
+    console.log(a,b);
+}
+acceptParameter(2,3,4,5);
