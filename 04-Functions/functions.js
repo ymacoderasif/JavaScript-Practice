@@ -2117,3 +2117,24 @@ function acceptParameter(a,b){
     console.log(a,b);
 }
 acceptParameter(2,3,4,5);
+
+
+
+
+
+
+
+
+/*
+=======================================================================================
+74. Write sum() that adds any number of arguments using the arguments object. 
+=======================================================================================
+*/
+function sum(){
+    let total = 0;
+    for(let i = 0; i < arguments.length;i++){
+        total = arguments[i] + total;
+    }
+    return total;
+}
+console.log(sum(1,2,3,4));
