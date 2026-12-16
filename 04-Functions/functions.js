@@ -2218,3 +2218,43 @@ function reverseString(str) {
 
 // Test case
 console.log(reverseString("hello"));
+
+
+
+
+
+
+
+
+/*
+==========================================================================================
+78. Write calculator(a, b, op) using switch for + - * /. Handle division by zero. 
+==========================================================================================
+*/
+function calculate(a,b,op){
+    let result;
+    switch(op){
+        case '+':
+            result = a + b;
+            break;
+        case '-':
+            result = a - b;
+            break;
+        case '*':
+            result = a * b;
+            break;
+        case '/':
+            if(b === 0){
+                return "Error: Divison by zero is not allowed";
+            }
+            result = a / b;
+            break;
+        default:
+            return "Invalid operator! please use +, -, *, /,";
+    }
+    return result;
+}
+console.log(`Addition:- ${calculate(5,3,'+')}`);
+console.log(`Subtraction:- ${calculate(5,3,'-')}`);
+console.log(`Multiplication:- ${calculate(5,3,'*')}`);
+console.log(`Division:- ${calculate(10,2,'/')}`);
