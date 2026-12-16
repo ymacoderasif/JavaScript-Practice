@@ -2165,3 +2165,37 @@ function impure(){
     console.log(a);
 }
 impure();
+
+
+
+
+
+
+
+
+/*
+=====================================================================
+76. Write a function that checks whether a number is prime. 
+=====================================================================
+*/
+function isPrime(num) {
+    if (num <= 1) {
+        return false;
+    }
+
+    // Check from 2 to the square root of num
+    for (let i = 2; i <= Math.sqrt(num); i++) {
+        if (num % i === 0) {
+            return false;
+        }
+    }
+
+    return true;
+}
+
+// Test cases
+console.log(isPrime(2));  // true
+console.log(isPrime(7));  // true
+console.log(isPrime(10)); // false
+console.log(isPrime(1));  // false
+console.log(isPrime(13)); // true
