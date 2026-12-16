@@ -8,11 +8,32 @@
 
 
 /*
-================================================================================
-1. Convert function square(n){ return n * n; } into an arrow function. 
-================================================================================
+========================================================================================
+1. Create an array of 5 fruits. Print the first item, the last item and the length. 
+========================================================================================
 */
 let fruitsName = ["orange","grapes","mango","banana","pineapple"];
 console.log(`First Item:- ${fruitsName[0]}`);
 console.log(`Last Item:- ${fruitsName[4]}`);
 console.log(`Array length:- ${fruitsName.length}`);
+
+
+
+
+
+
+
+
+
+/*
+======================================================================================================
+2. Predict the final array after push, pop, shift and unshift are applied one after another.
+======================================================================================================
+*/
+let arr = [1, 2, 3, 4, 5, 6, 7];
+
+arr.push(9);
+arr.pop();
+arr.shift();
+arr.unshift(0);
+console.log(arr);
