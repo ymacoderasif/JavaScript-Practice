@@ -2199,3 +2199,22 @@ console.log(isPrime(7));  // true
 console.log(isPrime(10)); // false
 console.log(isPrime(1));  // false
 console.log(isPrime(13)); // true
+
+
+
+
+
+
+
+
+/*
+========================================================
+77. Write a function that reverses a string. 
+========================================================
+*/
+function reverseString(str) {
+    return str.split("").reverse().join("");
+}
+
+// Test case
+console.log(reverseString("hello"));
