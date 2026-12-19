@@ -76,3 +76,22 @@ for (let i = 0; i < Number.length; i++) {
   }
 }
 console.log(largest);
+
+
+
+
+
+
+
+
+/*
+=============================================================
+5. Find the sum of all numbers in an array using a loop. 
+=============================================================
+*/
+let numArr = [10, 20, 30, 40, 50, 60];
+let totalNumber = 0;
+for (let i = 0; i < numArr.length; i++) {
+    totalNumber = totalNumber + numArr[i];
+}
+console.log(totalNumber);
