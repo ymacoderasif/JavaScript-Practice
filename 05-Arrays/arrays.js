@@ -55,3 +55,24 @@ let marks = [10, 20, 30, 40, 50];
 
 marks.splice(1,2);
 console.log(marks);
+
+
+
+
+
+
+
+
+/*
+====================================================================
+4. Find the largest number in an array without using Math.max. 
+====================================================================
+*/
+let Number = [10, 30, 40, 50, 60, 80];
+let largest = Number[0];
+for (let i = 0; i < Number.length; i++) {
+  if (Number[i] > largest) {
+    largest = Number[i];
+  }
+}
+console.log(largest);
