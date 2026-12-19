@@ -37,3 +37,21 @@ arr.pop();
 arr.shift();
 arr.unshift(0);
 console.log(arr);
+
+
+
+
+
+
+
+
+/*
+======================================================
+3.Remove 2 elements starting at index 1 using 
+splice.
+======================================================
+*/
+let marks = [10, 20, 30, 40, 50];
+
+marks.splice(1,2);
+console.log(marks);
