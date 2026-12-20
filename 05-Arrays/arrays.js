@@ -152,3 +152,19 @@ let arr2 = [60,70,80,90];
 let arr3 = arr1.concat(arr2);
 let result = arr3.join("-");
 console.log(result);
+
+
+
+
+
+
+
+
+/*
+===========================================================
+9. Flatten [1, [2, [3, [4]]]] into a single array. 
+===========================================================
+*/
+let data = [1,[2,[3,[4]]]];
+let flattenResult = data.flat(3);
+console.log(flattenResult);
