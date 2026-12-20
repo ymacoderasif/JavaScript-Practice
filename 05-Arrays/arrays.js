@@ -95,3 +95,25 @@ for (let i = 0; i < numArr.length; i++) {
     totalNumber = totalNumber + numArr[i];
 }
 console.log(totalNumber);
+
+
+
+
+
+
+
+
+/*
+======================================================
+6. Reverse an array without using reverse(). 
+======================================================
+*/
+function reverseArray(arr) {
+  let reversed = [];
+  for (let i = arr.length - 1; i >= 0; i--) {
+    reversed.push(arr[i]);
+  }
+  return reversed;
+}
+const originalArray = [1, 2, 3, 4, 5];
+console.log(reverseArray(originalArray));
