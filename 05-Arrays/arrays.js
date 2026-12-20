@@ -117,3 +117,19 @@ function reverseArray(arr) {
 }
 const originalArray = [1, 2, 3, 4, 5];
 console.log(reverseArray(originalArray));
+
+
+
+
+
+
+
+
+/*
+================================================
+7. Remove duplicate values from an array. 
+================================================
+*/
+let value = [1, 1, 2, 3, 4, 4, 5, 6];
+let removeDuplication = [...new Set(value)];
+console.log(removeDuplication);
