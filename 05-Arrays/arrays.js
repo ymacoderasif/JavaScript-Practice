@@ -168,3 +168,29 @@ console.log(result);
 let data = [1,[2,[3,[4]]]];
 let flattenResult = data.flat(3);
 console.log(flattenResult);
+
+
+
+
+
+
+
+
+/*
+==============================================================
+10. Count how many times each element appears in an array. 
+==============================================================
+*/
+const fruits = ["apple", "banana", "apple", "orange", "banana", "apple"];
+
+function countOccurrences(arr) {
+  let counts = {};
+
+  for (let item of arr) {
+    counts[item] = (counts[item] || 0) + 1;
+  }
+
+  return counts;
+}
+
+console.log(countOccurrences(fruits));
