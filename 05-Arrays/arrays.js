@@ -133,3 +133,22 @@ console.log(reverseArray(originalArray));
 let value = [1, 1, 2, 3, 4, 4, 5, 6];
 let removeDuplication = [...new Set(value)];
 console.log(removeDuplication);
+
+
+
+
+
+
+
+
+
+/*
+================================================================================================
+8. Join two arrays with concat, then convert the result into a string with join("-"). 
+================================================================================================
+*/
+let arr1 = [10,20,40,50];
+let arr2 = [60,70,80,90];
+let arr3 = arr1.concat(arr2);
+let result = arr3.join("-");
+console.log(result);
