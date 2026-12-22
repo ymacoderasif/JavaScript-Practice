@@ -19,3 +19,24 @@ let personObject = {
 };
 personObject.Name
 personObject['city']
+
+
+
+
+
+
+
+
+/*
+=====================================================================
+2. Add a new property, update an existing one and delete one. 
+=====================================================================
+*/
+let property = {
+    Name: "karan",
+    age : 19,
+    city : "GZB"
+}
+property.Course = "BCA";
+property.age = 22;
+delete property.Course;
