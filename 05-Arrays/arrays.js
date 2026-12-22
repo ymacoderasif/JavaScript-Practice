@@ -293,3 +293,29 @@ function mergeSortedArrays(arr1, arr2) {
 const sorted1 = [1, 3, 5, 7];
 const sorted2 = [2, 4, 6, 8];
 console.log("Merged Array:", mergeSortedArrays(sorted1, sorted2));
+
+
+
+
+
+
+
+
+/*
+================================================================================
+14. An array has numbers 1 to n with one missing.Find the missing number.
+================================================================================
+*/
+function findMissingNumber(arr, n) {
+  const expectedSum = (n * (n + 1)) / 2;
+
+  let actualSum = 0;
+  for (let num of arr) {
+    actualSum += num;
+  }
+
+  return expectedSum - actualSum;
+}
+
+const Misnumbers = [1, 2, 4, 5, 6];
+console.log("Missing Number:", findMissingNumber(Misnumbers, 6));
