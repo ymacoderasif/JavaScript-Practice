@@ -246,3 +246,23 @@ let objTwo = Object.assign(
   objOne,
 );
 console.log(objTwo);
+
+
+
+
+
+
+
+
+/*
+==============================================================
+12. Count the number of properties in an object. 
+==============================================================
+*/
+let userCount = {
+  Name: "Asif",
+  Age: 22,
+  Course: "BCA",
+};
+let CountUser = Object.keys(userCount).length;
+console.log(CountUser);
