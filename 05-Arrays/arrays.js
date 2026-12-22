@@ -384,3 +384,22 @@ let b = a;
 b.push(3)
 console.log(a);
 //output :- [1,2,3]
+
+
+
+
+
+
+
+
+/*
+===========================================================================================================
+18. Create [1,2,3,4,5] using Array.from({length: 5}, ...). Create an array of 5 zeros using 
+fill. 
+===========================================================================================================
+*/
+const arrOne = Array.from({ length: 5 }, (_, index) => index + 1);
+console.log(arrOne);
+
+const arrTwo = new Array(5).fill(0);
+console.log(arrTwo);
