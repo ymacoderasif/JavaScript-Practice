@@ -319,3 +319,25 @@ function findMissingNumber(arr, n) {
 
 const Misnumbers = [1, 2, 4, 5, 6];
 console.log("Missing Number:", findMissingNumber(Misnumbers, 6));
+
+
+
+
+
+
+
+
+/*
+===============================================
+15. Split an array into chunks of size n. 
+===============================================
+*/
+function chunkArray(arr, n) {
+  const result = [];
+  for (let i = 0; i < arr.length; i += n) {
+    result.push(arr.slice(i, i + n));
+  }
+  return result;
+}
+
+console.log(chunkArray([1, 2, 3, 4, 5, 6, 7, 8], 3));
