@@ -453,3 +453,27 @@ function moveZerosToEnd(arr) {
 
 const numberArr = [0, 1, 0, 3, 12];
 console.log(moveZerosToEnd(numberArr));
+
+
+
+
+
+
+
+
+/*
+=======================================================================
+21. Check if an array of numbers is sorted in ascending order. 
+=======================================================================
+*/
+function isSorted(arr) {
+  for (let i = 0; i < arr.length - 1; i++) {
+    if (arr[i] > arr[i + 1]) {
+      return false;
+    }
+  }
+  return true;
+}
+
+console.log(isSorted([1, 2, 3, 4, 5]));
+console.log(isSorted([1, 3, 2, 4, 5]));
