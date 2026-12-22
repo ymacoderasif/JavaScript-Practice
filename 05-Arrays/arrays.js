@@ -365,3 +365,22 @@ console.log(matrix[1][1]);
 for (let i = 0; i < matrix.length; i++) {
   console.log(matrix[i]);
 }
+
+
+
+
+
+
+
+
+/*
+====================================================================================================
+17. Predict the output: let a = [1,2]; let b = a; b.push(3); console.log(a); Then make 
+a real copy.
+====================================================================================================
+*/
+let a = [1,2];
+let b = a;
+b.push(3)
+console.log(a);
+//output :- [1,2,3]
