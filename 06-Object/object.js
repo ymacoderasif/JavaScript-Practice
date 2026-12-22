@@ -82,3 +82,25 @@ let valueKey = {
 for (let val in valueKey) {
   console.log(val, valueKey[val]);
 }
+
+
+
+
+
+
+
+
+/*
+===========================================================================
+5. Use Object.keys, Object.values and Object.entries on one object. 
+===========================================================================
+*/
+let Pair = {
+    Name: "Vani",
+    Age: 19,
+    Course: "BCA",
+    Gender: "Female"
+}
+Object.keys(Pair);
+Object.values(Pair);
+Object.entries(Pair);
