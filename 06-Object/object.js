@@ -59,4 +59,26 @@ let identifyValue = {
     Gender: "Male"
 }
 "city" in identifyValue;
-identifyValue.hasOwnProperty('city')
+identifyValue.hasOwnProperty('city');
+
+
+
+
+
+
+
+
+/*
+================================================================================
+4. Loop through an object using for...in and print each key and value. 
+================================================================================
+*/
+let valueKey = {
+  Name: "priya",
+  Course: "BBA",
+  age: 25,
+  Gender: "Female",
+};
+for (let val in valueKey) {
+  console.log(val, valueKey[val]);
+}
