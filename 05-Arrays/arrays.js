@@ -403,3 +403,23 @@ console.log(arrOne);
 
 const arrTwo = new Array(5).fill(0);
 console.log(arrTwo);
+
+
+
+
+
+
+
+
+/*
+====================================================
+19. Find the common elements of two arrays. 
+====================================================
+*/
+function findCommonElements(arr1, arr2) {
+  return arr1.filter(item => arr2.includes(item));
+}
+
+const array1 = [1, 2, 3, 4, 5];
+const array2 = [3, 4, 5, 6, 7];
+console.log(findCommonElements(array1, array2));
