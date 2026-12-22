@@ -500,3 +500,24 @@ function areArraysEqual(arr1, arr2) {
 
 console.log(areArraysEqual([1, 2, 3], [1, 2, 3]));
 console.log(areArraysEqual([1, 2, 3], [1, 3, 2]));
+
+
+
+
+
+
+
+
+/*
+===================================================================================================
+25. Predict the output: const arr = [1,2,3]; arr.length = 0; console.log(arr); and 
+arr[5] = 9; console.log(arr.length); 
+===================================================================================================
+*/
+const arrone = [1, 2, 3];
+arr1.length = 0;
+console.log(arrone);
+
+const arrtwo = [1, 2, 3];
+arrtwo[5] = 9;
+console.log(arr2.length);
