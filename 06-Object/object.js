@@ -266,3 +266,28 @@ let userCount = {
 };
 let CountUser = Object.keys(userCount).length;
 console.log(CountUser);
+
+
+
+
+
+
+
+/*
+====================================================
+13. Swap keys and values of an object. 
+====================================================
+*/
+let UserValue = {
+  Name: "Asif",
+  Age: "22",
+  City: "Noida",
+};
+
+let swapped = {};
+
+for (let key in UserValue) {
+  swapped[UserValue[key]] = key;
+}
+
+console.log(swapped);
