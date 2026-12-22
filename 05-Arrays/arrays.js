@@ -423,3 +423,33 @@ function findCommonElements(arr1, arr2) {
 const array1 = [1, 2, 3, 4, 5];
 const array2 = [3, 4, 5, 6, 7];
 console.log(findCommonElements(array1, array2));
+
+
+
+
+
+
+
+
+/*
+===================================================================================
+20. Move all zeros in an array to the end, keeping the order of the others. 
+===================================================================================
+*/
+function moveZerosToEnd(arr) {
+  let index = 0;
+  for (let i = 0; i < arr.length; i++) {
+    if (arr[i] !== 0) {
+      arr[index] = arr[i];
+      index++;
+    }
+  }
+  while (index < arr.length) {
+    arr[index] = 0;
+    index++;
+  }
+  return arr;
+}
+
+const numberArr = [0, 1, 0, 3, 12];
+console.log(moveZerosToEnd(numberArr));
