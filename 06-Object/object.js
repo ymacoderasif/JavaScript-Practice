@@ -196,3 +196,26 @@ const a = {
 const b = a;
 b.x = 2;
 console.log(a.x);
+
+
+
+
+
+
+
+
+/*
+============================================================================================
+10. Predict the output: Object.freeze on an object and then changing a property. 
+============================================================================================
+*/
+let userOne = {
+    name: "Asif",
+    age: 22
+};
+
+Object.freeze(userOne);
+
+userOne.age = 25;
+
+console.log(userOne);
