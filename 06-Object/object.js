@@ -40,3 +40,23 @@ let property = {
 property.Course = "BCA";
 property.age = 22;
 delete property.Course;
+
+
+
+
+
+
+
+
+/*
+=====================================================================
+3. Check if a property exists using in and hasOwnProperty. 
+=====================================================================
+*/
+let identifyValue = {
+    name : "vishal",
+    age : 24,
+    Gender: "Male"
+}
+"city" in identifyValue;
+identifyValue.hasOwnProperty('city')
