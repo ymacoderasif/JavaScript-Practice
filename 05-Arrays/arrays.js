@@ -249,3 +249,47 @@ function rotateArray(arr, k) {
 let myArr = [1, 2, 3, 4, 5];
 console.log("Original Array:", [1, 2, 3, 4, 5]);
 console.log("Rotated Array (k=2):", rotateArray(myArr, 2));
+
+
+
+
+
+
+
+
+/*
+========================================================
+13. Merge two sorted arrays into one sorted array. 
+========================================================
+*/
+function mergeSortedArrays(arr1, arr2) {
+  let merged = [];
+  let i = 0;
+  let j = 0;
+
+  while (i < arr1.length && j < arr2.length) {
+    if (arr1[i] < arr2[j]) {
+      merged.push(arr1[i]);
+      i++;
+    } else {
+      merged.push(arr2[j]);
+      j++;
+    }
+  }
+
+  while (i < arr1.length) {
+    merged.push(arr1[i]);
+    i++;
+  }
+
+  while (j < arr2.length) {
+    merged.push(arr2[j]);
+    j++;
+  }
+
+  return merged;
+}
+
+const sorted1 = [1, 3, 5, 7];
+const sorted2 = [2, 4, 6, 8];
+console.log("Merged Array:", mergeSortedArrays(sorted1, sorted2));
