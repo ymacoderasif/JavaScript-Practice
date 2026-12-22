@@ -152,3 +152,27 @@ const person = {
   },
 };
 console.log(person.introduce());
+
+
+
+
+
+
+
+
+/*
+==================================================================================================
+8. Use shorthand property names and a computed property name [key] in an object literal. 
+==================================================================================================
+*/
+let name = "Mohd Asif";
+let age = 22;
+let key = "city";
+
+let user = {
+    name,
+    age,
+    [key]: "Noida"
+};
+
+console.log(user);
