@@ -219,3 +219,30 @@ Object.freeze(userOne);
 userOne.age = 25;
 
 console.log(userOne);
+
+
+
+
+
+
+
+
+/*
+===================================================
+11. Merge two objects using Object.assign. 
+===================================================
+*/
+let objOne = {
+  Name: "Raran",
+  Age: 22,
+  City: "Noida",
+};
+
+let objTwo = Object.assign(
+  {
+    Address: "gali no 8",
+    pincode: 201301,
+  },
+  objOne,
+);
+console.log(objTwo);
