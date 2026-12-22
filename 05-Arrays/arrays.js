@@ -194,3 +194,35 @@ function countOccurrences(arr) {
 }
 
 console.log(countOccurrences(fruits));
+
+
+
+
+
+
+
+
+/*
+=====================================================
+11. Find the second largest number in an array.
+=====================================================
+*/
+const numbers = [10, 5, 20, 8, 20, 15];
+
+function findSecondLargest(arr) {
+  let largest = -Infinity;
+  let secondLargest = -Infinity;
+
+  for (let num of arr) {
+    if (num > largest) {
+      secondLargest = largest;
+      largest = num;
+    } else if (num > secondLargest && num !== largest) {
+      secondLargest = num;
+    }
+  }
+
+  return secondLargest;
+}
+
+console.log(findSecondLargest(numbers));
