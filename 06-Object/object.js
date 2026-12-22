@@ -128,3 +128,27 @@ let deepValue = {
   },
 };
 deepValue.Address?.location['city']
+
+
+
+
+
+
+
+
+/*
+==================================================================================
+7. Add a method to an object that uses this to return a full introduction. 
+==================================================================================
+*/
+const person = {
+  name: "Asif",
+  age: 22,
+  city: "Delhi",
+  introduce: function () {
+    return `Hello, my name is ${this.name}, I am ${
+      this.age
+    } years old and I live in ${this.city}.`;
+  },
+};
+console.log(person.introduce());
