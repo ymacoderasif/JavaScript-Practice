@@ -104,3 +104,27 @@ let Pair = {
 Object.keys(Pair);
 Object.values(Pair);
 Object.entries(Pair);
+
+
+
+
+
+
+
+
+/*
+=============================================================================
+6. Access a deeply nested property safely using optional chaining (?.). 
+=============================================================================
+*/
+let deepValue = {
+  Name: "Mohd Asif",
+  Age: 22,
+  Address: {
+    pincode: 201301,
+    location: {
+      city: "Noida",
+    },
+  },
+};
+deepValue.Address?.location['city']
