@@ -341,3 +341,27 @@ function chunkArray(arr, n) {
 }
 
 console.log(chunkArray([1, 2, 3, 4, 5, 6, 7, 8], 3));
+
+
+
+
+
+
+
+
+/*
+==================================================================================================
+16. Create a 3x3 matrix (array of arrays). Print one element and then print every row.
+==================================================================================================
+*/
+const matrix = [
+  [1, 2, 3],
+  [4, 5, 6],
+  [7, 8, 9]
+];
+
+console.log(matrix[1][1]);
+
+for (let i = 0; i < matrix.length; i++) {
+  console.log(matrix[i]);
+}
