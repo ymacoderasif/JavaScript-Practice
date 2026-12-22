@@ -226,3 +226,26 @@ function findSecondLargest(arr) {
 }
 
 console.log(findSecondLargest(numbers));
+
+
+
+
+
+
+
+
+/*
+=====================================================
+12. Rotate an array to the right by k positions.
+=====================================================
+*/
+function rotateArray(arr, k) {
+  k = k % arr.length;
+  let slicedPart = arr.splice(arr.length - k);
+  arr.unshift(...slicedPart);
+  return arr;
+}
+
+let myArr = [1, 2, 3, 4, 5];
+console.log("Original Array:", [1, 2, 3, 4, 5]);
+console.log("Rotated Array (k=2):", rotateArray(myArr, 2));
