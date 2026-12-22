@@ -477,3 +477,26 @@ function isSorted(arr) {
 
 console.log(isSorted([1, 2, 3, 4, 5]));
 console.log(isSorted([1, 3, 2, 4, 5]));
+
+
+
+
+
+
+
+
+/*
+====================================================================================
+22. Check whether two arrays are equal (same values in the same order).
+====================================================================================
+*/
+function areArraysEqual(arr1, arr2) {
+  if (arr1.length !== arr2.length) return false;
+  for (let i = 0; i < arr1.length; i++) {
+    if (arr1[i] !== arr2[i]) return false;
+  }
+  return true;
+}
+
+console.log(areArraysEqual([1, 2, 3], [1, 2, 3]));
+console.log(areArraysEqual([1, 2, 3], [1, 3, 2]));
