@@ -42,3 +42,18 @@ let selectall = document.querySelectorAll("li");
 for(let i = 0; i < selectall.length;i++){
     console.log(selectall[i]);
 }
+
+
+
+
+
+
+
+
+/*
+=============================================================================================================
+4. Select an input using an attribute selector (for example input[type="email"]) and read its value. 
+=============================================================================================================
+*/
+let selectInput = document.querySelector('input[type="email"]'  );
+console.log(selectInput.value);
