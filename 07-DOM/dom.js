@@ -14,3 +14,15 @@
 let selectHeading = document.getElementById("title");
 selectHeading.textContent = "Hello World";
 
+
+
+
+
+
+
+/*
+========================================================================
+2. Select the first element with class item using querySelector. 
+========================================================================
+*/
+let selectfirst = document.querySelector(".para");
