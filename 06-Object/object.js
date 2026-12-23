@@ -317,3 +317,35 @@ for (let val of people) {
   }
 }
 console.log(oldestpeople);
+
+
+
+
+
+
+
+
+/*
+===========================================================================
+15. Group an array of objects by a property (for example by city). 
+===========================================================================
+*/
+let peoplegroup = [
+  { Name: "Asif", city: "Noida" },
+  { Name: "Vishal", city: "Delhi" },
+  { Name: "Vani", city: "Noida" },
+  { Name: "Ayan", city: "Delhi" },
+  { Name: "Rahul", city: "Mumbai" },
+];
+
+let grouped = {};
+
+for (let val of peoplegroup) {
+  if (grouped[val.city]) {
+    grouped[val.city].push(val);
+  } else {
+    grouped[val.city] = [val];
+  }
+}
+
+console.log(grouped);
