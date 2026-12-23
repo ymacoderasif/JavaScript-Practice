@@ -349,3 +349,23 @@ for (let val of peoplegroup) {
 }
 
 console.log(grouped);
+
+
+
+
+
+
+
+
+/*
+===============================================================================================
+16. Convert an array of [key, value] pairs into an object using Object.fromEntries. 
+===============================================================================================
+*/
+let ConvertArr = [
+  ["Name", "Asif"],
+  ["Age", 22],
+  ["Course", "BCA"],
+];
+let ConvertResult = Object.fromEntries(ConvertArr);
+console.log(ConvertResult);
