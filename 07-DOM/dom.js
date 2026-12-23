@@ -91,3 +91,22 @@ console.log(changeparagraph);
 let createEle = document.createElement("li");
 createEle.textContent = "Apple";
 document.querySelector("ul").append(createEle);
+
+
+
+
+
+
+
+
+/*
+=====================================================================
+7. Remove an element using remove() and using removeChild. 
+=====================================================================
+*/
+let remElement = document.querySelector("ul");
+remElement.remove();
+
+let parent = document.querySelector("div");
+let child = document.querySelector("p");
+parent.removeChild(child);
