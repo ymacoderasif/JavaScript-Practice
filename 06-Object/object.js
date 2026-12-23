@@ -369,3 +369,45 @@ let ConvertArr = [
 ];
 let ConvertResult = Object.fromEntries(ConvertArr);
 console.log(ConvertResult);
+
+
+
+
+
+
+
+
+/*
+=====================================================================
+17. Check whether two objects have the same keys and values. 
+=====================================================================
+*/
+let obj1 = {
+  Name: "Asif",
+  Age: 22,
+  City: "Noida",
+};
+
+let obj2 = {
+  Name: "Asif",
+  Age: 22,
+  City: "Noida",
+};
+
+let keys1 = Object.keys(obj1);
+let keys2 = Object.keys(obj2);
+
+let result = true;
+
+if (keys1.length !== keys2.length) {
+  result = false;
+} else {
+  for (let key of keys1) {
+    if (!keys2.includes(key) || obj1[key] !== obj2[key]) {
+      result = false;
+      break;
+    }
+  }
+}
+
+console.log(result);
