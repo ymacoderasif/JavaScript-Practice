@@ -126,3 +126,20 @@ parent.removeChild(child);
 let changeColor = document.querySelector("h1");
 changeColor.style.color = "blue";
 changeColor.style.fontSize = "250px";
+
+
+
+
+
+
+
+
+/*
+===========================================================================
+9. Add and remove a CSS class using classList.add and classList.remove. 
+===========================================================================
+*/
+let addClass = document.querySelector("p");
+addClass.classList.add("box");
+addClass.classList.remove("box")
+console.log(addClass);
