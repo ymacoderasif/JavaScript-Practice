@@ -75,3 +75,19 @@ changeparagraph.innerHTML = "<h1>hello</h1>";
 document.querySelector("h1");
 changeparagraph.textContent = "hello World";
 console.log(changeparagraph);
+
+
+
+
+
+
+
+
+/*
+=====================================================================================
+6. Create a new <li> with createElement, set its text and add it to a <ul>. 
+=====================================================================================
+*/
+let createEle = document.createElement("li");
+createEle.textContent = "Apple";
+document.querySelector("ul").append(createEle);
