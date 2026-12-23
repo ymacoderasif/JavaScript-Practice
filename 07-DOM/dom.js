@@ -26,3 +26,19 @@ selectHeading.textContent = "Hello World";
 ========================================================================
 */
 let selectfirst = document.querySelector(".para");
+
+
+
+
+
+
+
+/*
+===============================================================================
+3. Select all <li> elements with querySelectorAll and loop over them. 
+===============================================================================
+*/
+let selectall = document.querySelectorAll("li");
+for(let i = 0; i < selectall.length;i++){
+    console.log(selectall[i]);
+}
