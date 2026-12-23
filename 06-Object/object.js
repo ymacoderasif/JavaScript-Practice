@@ -291,3 +291,29 @@ for (let key in UserValue) {
 }
 
 console.log(swapped);
+
+
+
+
+
+
+
+
+/*
+=======================================================================
+14. Given an array of people objects, find the oldest person. 
+=======================================================================
+*/
+let people = [
+  { Name: "Asif", age: 25 },
+  { Name: "Vishal", age: 40 },
+  { Name: "Vani", age: 50 },
+  { Name: "ayan", age: 60 },
+];
+let oldestpeople = people[0];
+for (let val of people) {
+  if (val.age > oldestpeople.age) {
+    oldestpeople = val;
+  }
+}
+console.log(oldestpeople);
