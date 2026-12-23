@@ -110,3 +110,19 @@ remElement.remove();
 let parent = document.querySelector("div");
 let child = document.querySelector("p");
 parent.removeChild(child);
+
+
+
+
+
+
+
+
+/*
+========================================================================
+8. Change the color and font size of a heading using element.style.
+========================================================================
+*/
+let changeColor = document.querySelector("h1");
+changeColor.style.color = "blue";
+changeColor.style.fontSize = "250px";
