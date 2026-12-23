@@ -57,3 +57,21 @@ for(let i = 0; i < selectall.length;i++){
 */
 let selectInput = document.querySelector('input[type="email"]'  );
 console.log(selectInput.value);
+
+
+
+
+
+
+
+
+/*
+=========================================================================================
+5. Change a paragraph's content using innerHTML and again using textContent. 
+=========================================================================================
+*/
+let changeparagraph = document.querySelector("p");
+changeparagraph.innerHTML = "<h1>hello</h1>";
+document.querySelector("h1");
+changeparagraph.textContent = "hello World";
+console.log(changeparagraph);
