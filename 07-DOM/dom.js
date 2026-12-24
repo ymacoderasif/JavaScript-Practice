@@ -261,3 +261,21 @@ console.log(creaDiv);
 let createpra = document.createElement("p");
 createpra.textContent = "Mohd Asif";
 document.querySelector("div").prepend(createpra);
+
+
+
+
+
+
+
+
+/*
+======================================================================
+17. When a button is clicked, add a new paragraph inside the div.
+======================================================================
+*/
+let clickbtn = document.querySelector("button");
+clickbtn.addEventListener("click",function(){
+    let createNewPara = document.createElement("p");
+    document.querySelector("div").appendChild(createNewPara);    
+});
