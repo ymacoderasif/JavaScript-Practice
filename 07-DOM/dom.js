@@ -351,3 +351,21 @@ seleinput.addEventListener("input",function(detils){
     let paragraphSelet = document.querySelector("p");
     paragraphSelet.textContent = `${detils.target.value}`;
 });
+
+
+
+
+
+
+
+
+/*
+==============================================================================================
+22. When the user changes a select option, display the selected value in a paragraph.
+==============================================================================================
+*/
+let userChange = document.querySelector("select");
+userChange.addEventListener("change",function(dets){
+    let userpara = document.querySelector("p");
+    userpara.textContent = `Selected Value: ${dets.target.value}`;
+});
