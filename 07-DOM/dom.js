@@ -245,3 +245,19 @@ creaDiv.appendChild(creaH2);
 creaDiv.appendChild(creatparag);
 document.querySelector("body").append(creaDiv);
 console.log(creaDiv);
+
+
+
+
+
+
+
+
+/*
+=======================================================
+16. Prepend a new paragraph inside an existing div.
+=======================================================
+*/
+let createpra = document.createElement("p");
+createpra.textContent = "Mohd Asif";
+document.querySelector("div").prepend(createpra);
