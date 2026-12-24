@@ -315,3 +315,21 @@ rembtn.addEventListener("click",function(){
     let divselect = document.querySelector("div");
     divselect.textContent = "";
 });
+
+
+
+
+
+
+
+
+/*
+====================================================================
+20. When a button is clicked, change the text of a heading.
+====================================================================
+*/
+let changebtn = document.querySelector("button");
+changebtn.addEventListener("click",function(){
+    let clichnBtn = document.querySelector("h1");
+    clichnBtn.textContent = "Hello World";
+});
