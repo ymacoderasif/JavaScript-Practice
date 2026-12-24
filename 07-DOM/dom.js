@@ -143,3 +143,20 @@ let addClass = document.querySelector("p");
 addClass.classList.add("box");
 addClass.classList.remove("box")
 console.log(addClass);
+
+
+
+
+
+
+
+
+/*
+==================================================================================
+10. Ek button select karo aur uska text "Click Me" se "Welcome" kar do.
+==================================================================================
+*/
+let click = document.querySelector("button");
+click.addEventListener("click",function(){
+    click.textContent = "Welcome";
+});
