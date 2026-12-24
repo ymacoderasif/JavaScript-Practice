@@ -279,3 +279,21 @@ clickbtn.addEventListener("click",function(){
     let createNewPara = document.createElement("p");
     document.querySelector("div").appendChild(createNewPara);    
 });
+
+
+
+
+
+
+
+
+/*
+================================================================
+18. When a button is clicked, remove an existing paragraph.
+================================================================
+*/
+let clickbtne = document.querySelector("button");
+clickbtne.addEventListener("click",function(){
+    let rempra = document.querySelector("p");
+    rempra.remove(); 
+});
