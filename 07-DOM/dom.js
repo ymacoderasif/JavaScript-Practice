@@ -297,3 +297,21 @@ clickbtne.addEventListener("click",function(){
     let rempra = document.querySelector("p");
     rempra.remove(); 
 });
+
+
+
+
+
+
+
+
+/*
+=============================================================================
+19. When a button is clicked, remove all the content inside the div.
+=============================================================================
+*/
+let rembtn = document.querySelector("button");
+rembtn.addEventListener("click",function(){
+    let divselect = document.querySelector("div");
+    divselect.textContent = "";
+});
