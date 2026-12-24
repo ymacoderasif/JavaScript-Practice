@@ -175,3 +175,34 @@ click.addEventListener("click",function(){
 */
 let selectpara = document.querySelector("p");
 selectpara.style.color = "red";
+
+
+
+
+
+
+
+
+/*
+====================================================================
+12. Select an image and change its src and alt attributes.
+====================================================================
+*/
+let selectImage = document.querySelector("img");
+selectImage.setAttribute("src","https://s3.ap-south-1.amazonaws.com/awsimages.imagesbazaar.com/1200x1800-old/21619/SM1125638.jpg?date=Fri%20Dec%2025%202026%2000:06:06%20GMT+0530%20(India%20Standard%20Time)");
+selectImage.setAttribute("alt","image");
+
+
+
+
+
+
+
+
+/*
+=======================================================================
+13. Select a link and change its href attribute to Google's URL.
+=======================================================================
+*/
+let ancharselect = document.querySelector("a");
+ancharselect.setAttribute("href","https://www.google.com/");
