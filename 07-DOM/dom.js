@@ -160,3 +160,18 @@ let click = document.querySelector("button");
 click.addEventListener("click",function(){
     click.textContent = "Welcome";
 });
+
+
+
+
+
+
+
+
+/*
+=================================================================
+11. Select a paragraph and change its text color to red.
+=================================================================
+*/
+let selectpara = document.querySelector("p");
+selectpara.style.color = "red";
