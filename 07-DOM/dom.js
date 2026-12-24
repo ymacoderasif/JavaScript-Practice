@@ -206,3 +206,19 @@ selectImage.setAttribute("alt","image");
 */
 let ancharselect = document.querySelector("a");
 ancharselect.setAttribute("href","https://www.google.com/");
+
+
+
+
+
+
+
+
+/*
+===========================================================================================
+14. Create a div, add the text "Hello World" inside it, and append it to the body.
+===========================================================================================
+*/
+let creatediv = document.createElement("div");
+creatediv.textContent = "Hello World";
+document.querySelector("body").append(creatediv);
