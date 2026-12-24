@@ -369,3 +369,20 @@ userChange.addEventListener("change",function(dets){
     let userpara = document.querySelector("p");
     userpara.textContent = `Selected Value: ${dets.target.value}`;
 });
+
+
+
+
+
+
+
+
+/*
+=====================================================================================================
+23. When the user presses any key on the keyboard, display the name of that key on the screen.
+=====================================================================================================
+*/
+let changPara = document.querySelector("p");
+window.addEventListener("keydown",function(val){
+    changPara.textContent = `${val.key}`;
+});
