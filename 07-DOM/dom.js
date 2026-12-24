@@ -222,3 +222,26 @@ ancharselect.setAttribute("href","https://www.google.com/");
 let creatediv = document.createElement("div");
 creatediv.textContent = "Hello World";
 document.querySelector("body").append(creatediv);
+
+
+
+
+
+
+
+
+/*
+===========================================================================================
+15. Create a div, add an h2 and a paragraph inside it, and then append it to the body.
+===========================================================================================
+*/
+let creaDiv = document.createElement("div");
+creaDiv.textContent = "Main Div";
+let creaH2 = document.createElement("h2");
+creaH2.textContent = "Heading Tag";
+let creatparag = document.createElement("p");
+creatparag.textContent = "Paragraph tag";
+creaDiv.appendChild(creaH2);
+creaDiv.appendChild(creatparag);
+document.querySelector("body").append(creaDiv);
+console.log(creaDiv);
