@@ -333,3 +333,21 @@ changebtn.addEventListener("click",function(){
     let clichnBtn = document.querySelector("h1");
     clichnBtn.textContent = "Hello World";
 });
+
+
+
+
+
+
+
+
+/*
+===============================================================================================
+21. When the user types something in an input field, display its value in a paragraph.
+===============================================================================================
+*/
+let seleinput = document.querySelector("input");
+seleinput.addEventListener("input",function(detils){
+    let paragraphSelet = document.querySelector("p");
+    paragraphSelet.textContent = `${detils.target.value}`;
+});
