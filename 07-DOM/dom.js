@@ -386,3 +386,21 @@ let changPara = document.querySelector("p");
 window.addEventListener("keydown",function(val){
     changPara.textContent = `${val.key}`;
 });
+
+
+
+
+
+
+
+
+/*
+======================================================================================================================
+22. When a button is clicked, add a CSS class to a div. When the button is clicked again, remove that class.
+======================================================================================================================
+*/
+let clasbtn = document.querySelector("button");
+clasbtn.addEventListener("click", function () {
+  let divClas = document.querySelector("div");
+  divClas.classList.toggle("firstBox");
+});
