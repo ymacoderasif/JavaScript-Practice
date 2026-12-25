@@ -396,11 +396,33 @@ window.addEventListener("keydown",function(val){
 
 /*
 ======================================================================================================================
-22. When a button is clicked, add a CSS class to a div. When the button is clicked again, remove that class.
+24. When a button is clicked, add a CSS class to a div. When the button is clicked again, remove that class.
 ======================================================================================================================
 */
 let clasbtn = document.querySelector("button");
 clasbtn.addEventListener("click", function () {
   let divClas = document.querySelector("div");
   divClas.classList.toggle("firstBox");
+});
+
+
+
+
+
+
+
+
+/*
+===================================================================================================================
+25. Notification Box: When a button is clicked, create a notification message and display it on the screen.
+===================================================================================================================
+*/
+let NotifBtn = document.querySelector("button");
+NotifBtn.addEventListener("click",function(){
+    let creaNotif = document.createElement("h3");
+    creaNotif.textContent = "Success!";
+    let creaNotifpara = document.createElement("p");
+    creaNotifpara.textContent = "Your notification has been displayed successfully.";
+    document.querySelector("body").append(creaNotif);
+    document.querySelector("body").append(creaNotifpara);
 });
