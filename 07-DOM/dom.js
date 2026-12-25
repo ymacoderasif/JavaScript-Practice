@@ -484,3 +484,22 @@ remList.addEventListener("click",function(){
     let listclick = document.querySelector("#mango");
     listclick.remove();
 });
+
+
+
+
+
+
+
+
+/*
+==============================================================================================================
+29. Live Preview: Type a name in an input field and automatically display "Hello, [name]" on the screen.
+==============================================================================================================
+*/
+let disinput = document.querySelector("input");
+disinput.addEventListener("input",function(inpValue){
+       let disheading = document.querySelector("h1");
+       disheading.textContent = ` Hello. ${disinput.value}`;
+    
+});
