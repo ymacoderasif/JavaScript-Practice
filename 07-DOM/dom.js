@@ -503,3 +503,21 @@ disinput.addEventListener("input",function(inpValue){
        disheading.textContent = ` Hello. ${disinput.value}`;
     
 });
+
+
+
+
+
+
+
+
+/*
+========================================================================================================================================================
+Q30. Character Counter: Create an input field that displays the total number of characters typed in a paragraph and updates automatically.
+========================================================================================================================================================
+*/
+let charCount = document.querySelector("input");
+charCount.addEventListener("input",function(charVal){
+    let charheading = document.querySelector("h1");
+    charheading.textContent = `Character Count: ${charCount.value.length}`;
+});
