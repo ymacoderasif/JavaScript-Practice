@@ -426,3 +426,21 @@ NotifBtn.addEventListener("click",function(){
     document.querySelector("body").append(creaNotif);
     document.querySelector("body").append(creaNotifpara);
 });
+
+
+
+
+
+
+
+
+/*
+============================================================================================
+26. Image Changer: When a button is clicked, change the src attribute of an image.
+============================================================================================
+*/
+let chanImagSrc = document.querySelector("button");
+chanImagSrc.addEventListener("click",function(){
+    let imagclick = document.querySelector("img");
+    imagclick.setAttribute("src","https://s3.ap-south-1.amazonaws.com/awsimages.imagesbazaar.com/1200x1800-old/15717/SM643420.jpg?date=Fri%20Dec%2025%202026%2015:12:38%20GMT+0530%20(India%20Standard%20Time)");
+});
