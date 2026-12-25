@@ -466,3 +466,21 @@ carBtn.addEventListener("click",function(carval){
     document.querySelector("ul").appendChild(list);
         
 });
+
+
+
+
+
+
+
+
+/*
+==================================================================================================
+28. Remove Item: Create a button that allows you to select and remove an item from a list.
+==================================================================================================
+*/
+let remList = document.querySelector("button");
+remList.addEventListener("click",function(){
+    let listclick = document.querySelector("#mango");
+    listclick.remove();
+});
