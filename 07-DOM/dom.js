@@ -444,3 +444,25 @@ chanImagSrc.addEventListener("click",function(){
     let imagclick = document.querySelector("img");
     imagclick.setAttribute("src","https://s3.ap-south-1.amazonaws.com/awsimages.imagesbazaar.com/1200x1800-old/15717/SM643420.jpg?date=Fri%20Dec%2025%202026%2015:12:38%20GMT+0530%20(India%20Standard%20Time)");
 });
+
+
+
+
+
+
+
+
+/*
+==================================================================================================================
+27. Dynamic List: Type an item in an input field. When the Add button is clicked, add that item to a list.
+==================================================================================================================
+*/
+let carBtn = document.querySelector("button");
+let undorder = document.querySelector("ul");
+carBtn.addEventListener("click",function(carval){
+    let cartinput = document.querySelector("input");
+    let list = document.createElement("li");
+    list.textContent = `${cartinput.value}`;
+    document.querySelector("ul").appendChild(list);
+        
+});
